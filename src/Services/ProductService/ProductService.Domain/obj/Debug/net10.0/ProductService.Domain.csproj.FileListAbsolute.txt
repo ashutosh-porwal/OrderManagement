@@ -1,0 +1,15 @@
+C:\Projects\OrdeManagementSystem\src\Services\ProductService\ProductService.Domain\bin\Debug\net10.0\ProductService.Domain.deps.json
+C:\Projects\OrdeManagementSystem\src\Services\ProductService\ProductService.Domain\bin\Debug\net10.0\ProductService.Domain.dll
+C:\Projects\OrdeManagementSystem\src\Services\ProductService\ProductService.Domain\bin\Debug\net10.0\ProductService.Domain.pdb
+C:\Projects\OrdeManagementSystem\src\Services\ProductService\ProductService.Domain\obj\Debug\net10.0\ProductService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\OrdeManagementSystem\src\Services\ProductService\ProductService.Domain\obj\Debug\net10.0\ProductService.Domain.AssemblyInfoInputs.cache
+C:\Projects\OrdeManagementSystem\src\Services\ProductService\ProductService.Domain\obj\Debug\net10.0\ProductService.Domain.AssemblyInfo.cs
+C:\Projects\OrdeManagementSystem\src\Services\ProductService\ProductService.Domain\obj\Debug\net10.0\ProductService.Domain.csproj.CoreCompileInputs.cache
+C:\Projects\OrdeManagementSystem\src\Services\ProductService\ProductService.Domain\obj\Debug\net10.0\ProductService.Domain.dll
+C:\Projects\OrdeManagementSystem\src\Services\ProductService\ProductService.Domain\obj\Debug\net10.0\refint\ProductService.Domain.dll
+C:\Projects\OrdeManagementSystem\src\Services\ProductService\ProductService.Domain\obj\Debug\net10.0\ProductService.Domain.pdb
+C:\Projects\OrdeManagementSystem\src\Services\ProductService\ProductService.Domain\obj\Debug\net10.0\ref\ProductService.Domain.dll
+C:\Projects\OrdeManagementSystem\src\Services\ProductService\ProductService.Domain\bin\Debug\net10.0\Shared.Contracts.dll
+C:\Projects\OrdeManagementSystem\src\Services\ProductService\ProductService.Domain\bin\Debug\net10.0\Shared.Contracts.pdb
+C:\Projects\OrdeManagementSystem\src\Services\ProductService\ProductService.Domain\obj\Debug\net10.0\ProductService.Domain.csproj.AssemblyReference.cache
+C:\Projects\OrdeManagementSystem\src\Services\ProductService\ProductService.Domain\obj\Debug\net10.0\ProductS.EEC24C0B.Up2Date

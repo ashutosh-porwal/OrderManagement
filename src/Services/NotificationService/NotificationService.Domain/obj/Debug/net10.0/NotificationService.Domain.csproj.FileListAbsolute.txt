@@ -1,0 +1,15 @@
+C:\Projects\OrdeManagementSystem\src\Services\NotificationService\NotificationService.Domain\bin\Debug\net10.0\NotificationService.Domain.deps.json
+C:\Projects\OrdeManagementSystem\src\Services\NotificationService\NotificationService.Domain\bin\Debug\net10.0\NotificationService.Domain.dll
+C:\Projects\OrdeManagementSystem\src\Services\NotificationService\NotificationService.Domain\bin\Debug\net10.0\NotificationService.Domain.pdb
+C:\Projects\OrdeManagementSystem\src\Services\NotificationService\NotificationService.Domain\obj\Debug\net10.0\NotificationService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\OrdeManagementSystem\src\Services\NotificationService\NotificationService.Domain\obj\Debug\net10.0\NotificationService.Domain.AssemblyInfoInputs.cache
+C:\Projects\OrdeManagementSystem\src\Services\NotificationService\NotificationService.Domain\obj\Debug\net10.0\NotificationService.Domain.AssemblyInfo.cs
+C:\Projects\OrdeManagementSystem\src\Services\NotificationService\NotificationService.Domain\obj\Debug\net10.0\NotificationService.Domain.csproj.CoreCompileInputs.cache
+C:\Projects\OrdeManagementSystem\src\Services\NotificationService\NotificationService.Domain\obj\Debug\net10.0\NotificationService.Domain.dll
+C:\Projects\OrdeManagementSystem\src\Services\NotificationService\NotificationService.Domain\obj\Debug\net10.0\refint\NotificationService.Domain.dll
+C:\Projects\OrdeManagementSystem\src\Services\NotificationService\NotificationService.Domain\obj\Debug\net10.0\NotificationService.Domain.pdb
+C:\Projects\OrdeManagementSystem\src\Services\NotificationService\NotificationService.Domain\obj\Debug\net10.0\ref\NotificationService.Domain.dll
+c:\Projects\OrdeManagementSystem\src\Services\NotificationService\NotificationService.Domain\bin\Debug\net10.0\Shared.Contracts.dll
+c:\Projects\OrdeManagementSystem\src\Services\NotificationService\NotificationService.Domain\bin\Debug\net10.0\Shared.Contracts.pdb
+c:\Projects\OrdeManagementSystem\src\Services\NotificationService\NotificationService.Domain\obj\Debug\net10.0\NotificationService.Domain.csproj.AssemblyReference.cache
+C:\Projects\OrdeManagementSystem\src\Services\NotificationService\NotificationService.Domain\obj\Debug\net10.0\Notifica.B3943425.Up2Date

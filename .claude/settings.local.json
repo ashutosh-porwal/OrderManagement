@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build *)",
+      "Bash(dotnet add *)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Projects\\\\OrdeManagementSystem\\\\src\\\\Shared\\\\Shared.Contracts\" -Exclude \"bin\",\"obj\" -Recurse -File | Where-Object {$_.Extension -eq \".cs\" -or $_.Extension -eq \".csproj\"} | Select-Object FullName | Sort-Object)",
+      "PowerShell(dir -Recurse \"C:\\\\Projects\\\\OrdeManagementSystem\\\\src\\\\Services\\\\NotificationService\" -Exclude \"bin\",\"obj\" -File | Where-Object {$_.Extension -match \"\\\\.\\(cs|csproj\\)$\"} | ForEach-Object {$_.FullName})",
+      "PowerShell(dir -Recurse \"C:\\\\Projects\\\\OrdeManagementSystem\\\\src\\\\Shared\\\\Shared.Contracts\" -Exclude \"bin\",\"obj\" -File | Where-Object {$_.Extension -match \"\\\\.\\(cs|csproj\\)$\"} | ForEach-Object {$_.FullName})",
+      "Bash(Remove-Item \"c:\\\\Projects\\\\OrdeManagementSystem\\\\src\\\\Services\\\\NotificationService\\\\NotificationService.Worker\\\\Worker.cs\" -Force)",
+      "PowerShell(dotnet build \"c:\\\\Projects\\\\OrdeManagementSystem\\\\src\\\\Services\\\\NotificationService\\\\NotificationService.Worker\\\\NotificationService.Worker.csproj\" 2>&1)",
+      "PowerShell(dotnet build \"c:\\\\Projects\\\\OrdeManagementSystem\\\\src\\\\ApiGateway\\\\ApiGateway\\\\ApiGateway.csproj\" 2>&1)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Projects\\\\OrdeManagementSystem\" -Recurse -Directory)",
+      "Bash(Select-Object -ExpandProperty FullName)",
+      "Bash(npx tsc *)",
+      "PowerShell(head -30)"
+    ]
+  }
+}

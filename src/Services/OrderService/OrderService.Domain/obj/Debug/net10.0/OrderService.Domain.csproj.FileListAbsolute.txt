@@ -1,0 +1,15 @@
+C:\Projects\OrdeManagementSystem\src\Services\OrderService\OrderService.Domain\bin\Debug\net10.0\OrderService.Domain.deps.json
+C:\Projects\OrdeManagementSystem\src\Services\OrderService\OrderService.Domain\bin\Debug\net10.0\OrderService.Domain.dll
+C:\Projects\OrdeManagementSystem\src\Services\OrderService\OrderService.Domain\bin\Debug\net10.0\OrderService.Domain.pdb
+C:\Projects\OrdeManagementSystem\src\Services\OrderService\OrderService.Domain\obj\Debug\net10.0\OrderService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\OrdeManagementSystem\src\Services\OrderService\OrderService.Domain\obj\Debug\net10.0\OrderService.Domain.AssemblyInfoInputs.cache
+C:\Projects\OrdeManagementSystem\src\Services\OrderService\OrderService.Domain\obj\Debug\net10.0\OrderService.Domain.AssemblyInfo.cs
+C:\Projects\OrdeManagementSystem\src\Services\OrderService\OrderService.Domain\obj\Debug\net10.0\OrderService.Domain.csproj.CoreCompileInputs.cache
+C:\Projects\OrdeManagementSystem\src\Services\OrderService\OrderService.Domain\obj\Debug\net10.0\OrderService.Domain.dll
+C:\Projects\OrdeManagementSystem\src\Services\OrderService\OrderService.Domain\obj\Debug\net10.0\refint\OrderService.Domain.dll
+C:\Projects\OrdeManagementSystem\src\Services\OrderService\OrderService.Domain\obj\Debug\net10.0\OrderService.Domain.pdb
+C:\Projects\OrdeManagementSystem\src\Services\OrderService\OrderService.Domain\obj\Debug\net10.0\ref\OrderService.Domain.dll
+C:\Projects\OrdeManagementSystem\src\Services\OrderService\OrderService.Domain\bin\Debug\net10.0\Shared.Contracts.dll
+C:\Projects\OrdeManagementSystem\src\Services\OrderService\OrderService.Domain\bin\Debug\net10.0\Shared.Contracts.pdb
+C:\Projects\OrdeManagementSystem\src\Services\OrderService\OrderService.Domain\obj\Debug\net10.0\OrderService.Domain.csproj.AssemblyReference.cache
+C:\Projects\OrdeManagementSystem\src\Services\OrderService\OrderService.Domain\obj\Debug\net10.0\OrderSer.691E6680.Up2Date

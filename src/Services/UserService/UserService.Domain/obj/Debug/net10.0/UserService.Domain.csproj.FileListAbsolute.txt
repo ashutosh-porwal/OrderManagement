@@ -1,0 +1,15 @@
+C:\Projects\OrdeManagementSystem\src\Services\UserService\UserService.Domain\bin\Debug\net10.0\UserService.Domain.deps.json
+C:\Projects\OrdeManagementSystem\src\Services\UserService\UserService.Domain\bin\Debug\net10.0\UserService.Domain.dll
+C:\Projects\OrdeManagementSystem\src\Services\UserService\UserService.Domain\bin\Debug\net10.0\UserService.Domain.pdb
+C:\Projects\OrdeManagementSystem\src\Services\UserService\UserService.Domain\obj\Debug\net10.0\UserService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\OrdeManagementSystem\src\Services\UserService\UserService.Domain\obj\Debug\net10.0\UserService.Domain.AssemblyInfoInputs.cache
+C:\Projects\OrdeManagementSystem\src\Services\UserService\UserService.Domain\obj\Debug\net10.0\UserService.Domain.AssemblyInfo.cs
+C:\Projects\OrdeManagementSystem\src\Services\UserService\UserService.Domain\obj\Debug\net10.0\UserService.Domain.csproj.CoreCompileInputs.cache
+C:\Projects\OrdeManagementSystem\src\Services\UserService\UserService.Domain\obj\Debug\net10.0\UserService.Domain.dll
+C:\Projects\OrdeManagementSystem\src\Services\UserService\UserService.Domain\obj\Debug\net10.0\refint\UserService.Domain.dll
+C:\Projects\OrdeManagementSystem\src\Services\UserService\UserService.Domain\obj\Debug\net10.0\UserService.Domain.pdb
+C:\Projects\OrdeManagementSystem\src\Services\UserService\UserService.Domain\obj\Debug\net10.0\ref\UserService.Domain.dll
+C:\Projects\OrdeManagementSystem\src\Services\UserService\UserService.Domain\bin\Debug\net10.0\Shared.Contracts.dll
+C:\Projects\OrdeManagementSystem\src\Services\UserService\UserService.Domain\bin\Debug\net10.0\Shared.Contracts.pdb
+C:\Projects\OrdeManagementSystem\src\Services\UserService\UserService.Domain\obj\Debug\net10.0\UserService.Domain.csproj.AssemblyReference.cache
+C:\Projects\OrdeManagementSystem\src\Services\UserService\UserService.Domain\obj\Debug\net10.0\UserServ.A0DBE7DD.Up2Date
