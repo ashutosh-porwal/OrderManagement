@@ -1,7 +1,20 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Projects\\OrdeManagementSystem\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8CA7AEF8-E845-E698-60A2-8A0F862C4EE4}|src\\Services\\NotificationService\\NotificationService.Application\\NotificationService.Application.csproj|c:\\projects\\ordemanagementsystem\\src\\services\\notificationservice\\notificationservice.application\\features\\notifications\\ordercancelled\\handleordercancelledcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CA7AEF8-E845-E698-60A2-8A0F862C4EE4}|src\\Services\\NotificationService\\NotificationService.Application\\NotificationService.Application.csproj|solutionrelative:src\\services\\notificationservice\\notificationservice.application\\features\\notifications\\ordercancelled\\handleordercancelledcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA6B3A74-EB8C-FB04-9003-62E3FE95A1A5}|src\\Services\\NotificationService\\NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|c:\\projects\\ordemanagementsystem\\src\\services\\notificationservice\\notificationservice.infrastructure\\messaging\\consumers\\ordercancelledeventconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA6B3A74-EB8C-FB04-9003-62E3FE95A1A5}|src\\Services\\NotificationService\\NotificationService.Infrastructure\\NotificationService.Infrastructure.csproj|solutionrelative:src\\services\\notificationservice\\notificationservice.infrastructure\\messaging\\consumers\\ordercancelledeventconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B3B4E95-6BA3-EA76-5197-E824424E8F5F}|src\\Services\\OrderService\\OrderService.Application\\OrderService.Application.csproj|c:\\projects\\ordemanagementsystem\\src\\services\\orderservice\\orderservice.application\\features\\orders\\cancelorder\\cancelordercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B3B4E95-6BA3-EA76-5197-E824424E8F5F}|src\\Services\\OrderService\\OrderService.Application\\OrderService.Application.csproj|solutionrelative:src\\services\\orderservice\\orderservice.application\\features\\orders\\cancelorder\\cancelordercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +22,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HandleOrderCancelledCommandHandler.cs",
+              "DocumentMoniker": "C:\\Projects\\OrdeManagementSystem\\src\\Services\\NotificationService\\NotificationService.Application\\Features\\Notifications\\OrderCancelled\\HandleOrderCancelledCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\Services\\NotificationService\\NotificationService.Application\\Features\\Notifications\\OrderCancelled\\HandleOrderCancelledCommandHandler.cs",
+              "ToolTip": "C:\\Projects\\OrdeManagementSystem\\src\\Services\\NotificationService\\NotificationService.Application\\Features\\Notifications\\OrderCancelled\\HandleOrderCancelledCommandHandler.cs",
+              "RelativeToolTip": "src\\Services\\NotificationService\\NotificationService.Application\\Features\\Notifications\\OrderCancelled\\HandleOrderCancelledCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T03:04:34.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderCancelledEventConsumer.cs",
+              "DocumentMoniker": "C:\\Projects\\OrdeManagementSystem\\src\\Services\\NotificationService\\NotificationService.Infrastructure\\Messaging\\Consumers\\OrderCancelledEventConsumer.cs",
+              "RelativeDocumentMoniker": "src\\Services\\NotificationService\\NotificationService.Infrastructure\\Messaging\\Consumers\\OrderCancelledEventConsumer.cs",
+              "ToolTip": "C:\\Projects\\OrdeManagementSystem\\src\\Services\\NotificationService\\NotificationService.Infrastructure\\Messaging\\Consumers\\OrderCancelledEventConsumer.cs",
+              "RelativeToolTip": "src\\Services\\NotificationService\\NotificationService.Infrastructure\\Messaging\\Consumers\\OrderCancelledEventConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T03:04:16.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CancelOrderCommandHandler.cs",
+              "DocumentMoniker": "C:\\Projects\\OrdeManagementSystem\\src\\Services\\OrderService\\OrderService.Application\\Features\\Orders\\CancelOrder\\CancelOrderCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\Services\\OrderService\\OrderService.Application\\Features\\Orders\\CancelOrder\\CancelOrderCommandHandler.cs",
+              "ToolTip": "C:\\Projects\\OrdeManagementSystem\\src\\Services\\OrderService\\OrderService.Application\\Features\\Orders\\CancelOrder\\CancelOrderCommandHandler.cs",
+              "RelativeToolTip": "src\\Services\\OrderService\\OrderService.Application\\Features\\Orders\\CancelOrder\\CancelOrderCommandHandler.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T03:03:01.148Z",
+              "EditorCaption": ""
             }
           ]
         }

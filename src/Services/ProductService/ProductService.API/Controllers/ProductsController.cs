@@ -33,7 +33,7 @@ public class ProductsController : ControllerBase
         return Ok(result);
     }
 
-    [Authorize(Roles = "Admin")]
+    [Authorize(Roles = "User")]
     [HttpPost]
     public async Task<IActionResult> Create([FromBody] CreateProductRequest req, CancellationToken ct)
     {
